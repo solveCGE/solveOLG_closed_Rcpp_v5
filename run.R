@@ -21,7 +21,7 @@ cat("\nSIMPLE AUERBACH-KOTLIKOFF CLOSED ECONOMY MODEL IN R/C++\n\n")
 tend            = 300L   # number of periods
 nag             = 100L   # number of age groups (nag = x => max age = x-1)
 budget_bal      = 3L     # budget closing instrument (1.. tauW, 2.. tauF, 3.. tauC, 4.. taul, 5.. tauprof, 6.. cG) to fulfill given debt path
-nthrds          = 20L    # number of threads used in solveOLG() [check no. of available cores with parallel::detectCores()]
+nthrds          = 4L     # number of threads used in solveOLG() [check no. of available cores with parallel::detectCores()]
 
 # initializes all variables globally
 source("initdata.R")
